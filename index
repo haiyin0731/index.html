@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programm & Kulturführer – Chinesische Frühlingsfest-Gala Augsburg 2026</title>
+  <style>
+    :root{
+      --red:#8b1e1e;
+      --red2:#b33131;
+      --gold:#d4af37;
+      --bg:#f7f0e6;
+      --card:#fffdf9;
+      --text:#2f241f;
+      --muted:#6e6058;
+      --line:#eadcc9;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+    .hero{background:linear-gradient(180deg,var(--red) 0%,var(--red2) 100%);color:#fff;padding:48px 20px 36px;position:relative;overflow:hidden;border-bottom:4px solid var(--gold)}
+    .hero:before{content:"🏮 🏮 🏮 🏮 🏮 🏮";position:absolute;inset:12px auto auto 0;width:100%;text-align:center;font-size:36px;opacity:.15;letter-spacing:18px;white-space:nowrap}
+    .container{width:min(980px,92vw);margin:0 auto}
+    h1{margin:24px 0 10px;font-size:clamp(32px,5vw,52px);line-height:1.1}
+    .sub{color:#ffe9b7;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+    .lead{max-width:760px;font-size:18px;color:#fff3ea;margin-top:12px}
+    .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);padding:8px 12px;border-radius:999px;backdrop-filter:blur(8px);font-size:14px}
+    .intro{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:26px auto}
+    .box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 8px 28px rgba(0,0,0,.04)}
+    .box h3{margin:8px 0 8px;font-size:18px}
+    .box p{margin:0;color:var(--muted);font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0 30px}
+    .figure{overflow:hidden;border-radius:22px;background:var(--card);border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.04)}
+    .figure img{display:block;width:100%;height:180px;object-fit:cover;background:#eee}
+    .figure .cap{padding:12px 14px}
+    .figure .cap b{display:block;margin-bottom:4px}
+    .figure .cap span{color:var(--muted);font-size:14px}
+    .section-title{margin:28px 0 14px;font-size:28px;color:var(--red)}
+    details{background:var(--card);border:1px solid var(--line);border-radius:22px;margin:14px 0;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.04)}
+    summary{list-style:none;cursor:pointer;padding:18px;display:flex;gap:14px;align-items:flex-start}
+    summary::-webkit-details-marker{display:none}
+    .badge{min-width:48px;height:48px;display:grid;place-items:center;background:#fff5f1;border:1px solid #f5dbd2;border-radius:16px;font-size:24px}
+    .sum-title{flex:1}
+    .sum-title .small{color:var(--red2);font-size:12px;text-transform:uppercase;letter-spacing:.15em;font-weight:700}
+    .sum-title h4{margin:3px 0 2px;font-size:21px;line-height:1.3}
+    .sum-title .type{color:var(--muted);font-size:14px}
+    .toggle{align-self:center;background:#f5efe7;border-radius:999px;padding:6px 10px;font-size:12px;color:#6f5a4e;white-space:nowrap}
+    details[open] .toggle{background:#f8e1d8;color:var(--red)}
+    .content{border-top:1px solid #efe4d6;padding:16px 18px 20px}
+    .content-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);gap:18px}
+    .content p{margin:0 0 12px}
+    .content img{width:100%;height:220px;object-fit:cover;border-radius:18px;border:1px solid var(--line);background:#eee}
+    .note{background:#fff8ee;border:1px solid #f1e0bd;padding:10px 12px;border-radius:14px;color:#715b33;font-size:14px;margin-top:12px}
+    footer{margin:36px 0 48px;text-align:center;color:var(--muted);font-size:14px}
+    @media (max-width:760px){.content-grid{grid-template-columns:1fr}.hero{padding-top:40px}.sum-title h4{font-size:18px}.toggle{display:none}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="sub">Chinesische Frühlingsfest-Gala Augsburg 2026</div>
+      <h1>Programm & Kulturführer</h1>
+      <div class="lead">Ein digitaler Begleiter für deutschsprachige Gäste. Hier finden Sie Hintergründe zu Musik, Tanz, Theater, Instrumenten sowie kurze inhaltliche Erläuterungen zu ausgewählten Liedern des Abends.</div>
+      <div class="meta">
+        <div class="pill">21.03.2026 · 17:00–19:30</div>
+        <div class="pill">Am Hopfengarten 12, 86391 Stadtbergen</div>
+        <div class="pill">Tippen Sie auf einen Programmpunkt, um mehr zu erfahren</div>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="intro">
+      <div class="box"><div style="font-size:26px">🎉</div><h3>Was ist das Frühlingsfest?</h3><p>Das chinesische Frühlingsfest ist das wichtigste traditionelle Familienfest in China. Es steht für Neubeginn, Heimkehr, Gemeinschaft und Hoffnung.</p></div>
+      <div class="box"><div style="font-size:26px">🧧</div><h3>Warum so viel Rot?</h3><p>Rot gilt als Farbe des Glücks, der Freude und des Schutzes. Laternen, Festdekorationen und Kleidung greifen diese Symbolik bewusst auf.</p></div>
+      <div class="box"><div style="font-size:26px">🎶</div><h3>Was erwartet Sie heute?</h3><p>Von klassischer Instrumentalmusik über Oper, Tanz und Komik bis zu modernen Liedern zeigt das Programm viele Facetten chinesischer Kultur im Dialog mit Europa.</p></div>
+    </section>
+
+    <h2 class="section-title">Bildwelt des Abends</h2>
+    <section class="gallery">
+      <div class="figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hsinchu%20Youth%20Chinese%20Orchestra%2020220827a.jpg" alt="Orchester" /><div class="cap"><b>Frühlingsfest-Ouvertüre</b><span>Festliche Ensemble- und Orchestertradition</span></div></div>
+      <div class="figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Guzheng.jpg" alt="Guzheng" /><div class="cap"><b>Guzheng</b><span>Traditionelles chinesisches Zupfinstrument</span></div></div>
+      <div class="figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Face-changing%20%282070941299%29.jpg" alt="Maskenwechsel" /><div class="cap"><b>Maskenwechsel</b><span>Berühmte Kunst der Sichuan-Oper</span></div></div>
+      <div class="figure"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hulunbuir%20Grasslands%2C%20Inner%20Mongolia%20-%209758628436.jpg" alt="Grassland" /><div class="cap"><b>Heimat & Landschaft</b><span>Weite Naturbilder der Prärie von Hulunbuir</span></div></div>
+    </section>
+
+    <h2 class="section-title">Programm</h2>
+
+    <details><summary><div class="badge">🎊</div><div class="sum-title"><div class="small">Programm 1</div><h4>Frühlingsfest-Ouvertüre</h4><div class="type">Eröffnung: Klavier vierhändig, Violine, Flöte, Trommel und Becken</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Die „Frühlingsfest-Ouvertüre“ gehört zu den bekanntesten festlichen Musikstücken Chinas. Sie ist eng mit der Atmosphäre des chinesischen Neujahrs verbunden und wird häufig als Auftakt großer Gala-Veranstaltungen gespielt.</p><p>Das Werk verbindet chinesische Festmelodik mit moderner Ensemble- und Orchestertradition. Es steht für Wiedersehen, Lebensfreude und den feierlichen Beginn eines neuen Jahres.</p><div class="note">Mitwirkende: Shenglong Li, Hanyang Zhai, Zhiyin Zhou, Xiaotian Han, Shuo Fu, Chenyu Zhu.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hsinchu%20Youth%20Chinese%20Orchestra%2020220827a.jpg" alt="Frühlingsfest-Ouvertüre" /></div></div></div></details>
+
+    <details><summary><div class="badge">🎼</div><div class="sum-title"><div class="small">Programm 2</div><h4>Guzheng – Hohe Berge und fließendes Wasser</h4><div class="type">Guzheng-Solo mit Live-Malerei</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Die Guzheng ist ein traditionelles chinesisches Zupfinstrument mit langer Geschichte. Das Stück „Hohe Berge und fließendes Wasser“ gehört zu den berühmtesten Werken der chinesischen Instrumentalmusik.</p><p>Es verweist auf die Legende von Bo Ya und Zhong Ziqi: Ein Musiker findet in einem Zuhörer jemanden, der seine Musik vollkommen versteht. Deshalb steht das Werk bis heute für wahre Freundschaft und tiefes gegenseitiges Verstehen.</p><div class="note">Im Programm mit Live-Malerei angekündigt. Guzheng: Li Zhao / Künstler: Weixing Hu.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Guzheng.jpg" alt="Guzheng" /></div></div></div></details>
+
+    <details><summary><div class="badge">🎭</div><div class="sum-title"><div class="small">Programm 3</div><h4>Sichuan-Oper – Maskenwechsel</h4><div class="type">Traditionelles Theater</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Der Maskenwechsel, chinesisch „Bian Lian“, ist eine spektakuläre Bühnentechnik der Sichuan-Oper. In Sekundenbruchteilen ändern Darsteller ihre Gesichter und machen damit Gefühle, Rollenwechsel und dramatische Wendungen sichtbar.</p><p>Diese Kunstform gilt als immaterielles Kulturerbe und als eine der bekanntesten Ausdrucksformen chinesischer Theaterkunst.</p><div class="note">Darstellerin: Elisabeth Chen, 12 Jahre alt.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Face-changing%20%282070941299%29.jpg" alt="Maskenwechsel" /></div></div></div></details>
+
+    <details><summary><div class="badge">🎤</div><div class="sum-title"><div class="small">Programm 4</div><h4>Volkslied-Duett – Wenn die Glöckchen klingen und die Vögel singen</h4><div class="type">Sopran und Tenor</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Chinesische Volkslieder spiegeln oft Landschaft, Alltag und Gefühle wider. Dieses Duett entfaltet ein lebendiges Naturbild mit klingenden Glöckchen, singenden Vögeln und einer heiteren, bewegten Szenerie.</p><p>Es zeigt die enge Verbindung zwischen Mensch und Natur und bringt zugleich den Charakter regionaler Volksmusik auf die Bühne.</p><div class="note">Interpreten: Zhou Min und Xue Zhong.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Stone%20forest%2C%20Yunnan%2C%20China.jpg" alt="Volkslied" /></div></div></div></details>
+
+    <details><summary><div class="badge">📚</div><div class="sum-title"><div class="small">Programm 5</div><h4>Gedichte & Kinderchor</h4><div class="type">Rezitation und Chorlieder</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Klassische chinesische Dichtung gehört seit Jahrhunderten zum kulturellen Kern des Frühlingsfests. Gedichte wie „Yuan Ri“ thematisieren den Neujahrsmorgen, Feuerwerk, neues Glück und den Beginn eines frischen Jahres.</p><p>Im Kinderchor folgen zwei besonders bekannte Lieder: „Gong Xi Gong Xi“ ist ein Gratulationslied für das neue Jahr und besingt, dass der Winter endet und der Frühling neues Leben bringt. „Wo ist der Frühling?“ führt Kinder spielerisch durch Blumen, Gras und Vogelgesang.</p><div class="note">Rezitation durch die 2. Klasse der Augsburger Chinesischen Schule, Chor durch die 1. und 3. Klassen.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20New%20Year%20Celebrations%20with%20Lanterns%20in%20Singapore.jpg" alt="Neujahrslieder" /></div></div></div></details>
+
+    <details><summary><div class="badge">🌏</div><div class="sum-title"><div class="small">Programm 6</div><h4>Liederzyklus – Deutsch-Chinesische Freundschaft · Jugend · Zukunft</h4><div class="type">Mehrsprachiger Liedblock</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Dieser Programmteil verbindet verschiedene Sprachen und kulturelle Räume. Das zweisprachige Lied „Kleine Kinder, kleine Sorgen“ steht für Kindheit und das Leben zwischen zwei Sprachwelten. „Feuerwerk“ bringt moderne deutsche Popkultur auf die Bühne, „Voilà“ eine französische Klangfarbe und „An den Frühling“ das Motiv von Neubeginn und Hoffnung.</p><p>So entsteht ein musikalischer Dialog zwischen China und Europa, zwischen Jugend, Erinnerung und Zukunft.</p><div class="note">Mit Andi Block, Tim Baumann, Anna Hab, Luqi Ouyang sowie Zihan Guo und Shenglong Li.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hsinchu%20Youth%20Chinese%20Orchestra%2020220827a.jpg" alt="Liederzyklus" /></div></div></div></details>
+
+    <details><summary><div class="badge">😄</div><div class="sum-title"><div class="small">Programm 7</div><h4>Xiangsheng – Mein Universitätsleben</h4><div class="type">Chinesische Dialogkomik</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Xiangsheng ist eine traditionelle chinesische Bühnenkomik, die oft mit schnellen Dialogen, Wortspielen und pointierten Übertreibungen arbeitet. Sie entstand in Nordchina und entwickelte sich zu einer der beliebtesten urbanen Unterhaltungsformen.</p><p>Das Stück „Mein Universitätsleben“ greift Alltagserfahrungen des Studiums auf – mit Humor, Tempo und Wiedererkennungseffekten.</p><div class="note">Darsteller: Shenglong Li und Youpeng He.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Face-changing%20%282070941299%29.jpg" alt="Xiangsheng" /></div></div></div></details>
+
+    <details><summary><div class="badge">💃</div><div class="sum-title"><div class="small">Programm 8</div><h4>Klassischer Tanz – Nachtbankett der Tang-Dynastie</h4><div class="type">Trio</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Die Tang-Dynastie gilt als eine Glanzzeit chinesischer Kultur, Kunst und kosmopolitischer Offenheit. Tänze, Gewänder und höfische Feste dieser Zeit prägen bis heute das kulturelle Vorstellungsbild vieler Menschen.</p><p>„Nachtbankett der Tang-Dynastie“ ruft die Atmosphäre eines eleganten Hofabends wach: Musik, Bewegung, Anmut und festliche Geselligkeit.</p><div class="note">Tänzerinnen: Min Zhou, Xiaoling Guo, Yuan Zhang.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Court%20Ladies%20of%20the%20Tang.jpg" alt="Tang Tanz" /></div></div></div></details>
+
+    <details><summary><div class="badge">🪕</div><div class="sum-title"><div class="small">Programm 9</div><h4>Guqin – Frühlingsausflug & Der trunkene Gelehrte</h4><div class="type">Guqin-Gesang und Solo</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Die Guqin ist eines der ältesten chinesischen Zitherinstrumente und eng mit der Gelehrtenkultur verbunden. Anders als viele Bühneninstrumente sucht sie nicht Lautstärke, sondern Konzentration, Feinheit und innere Tiefe.</p><p>„Frühlingsausflug“ ruft Bilder von Natur und stiller Freude hervor. „Der trunkene Gelehrte“ verbindet Freiheit, Exzentrik und poetische Gelassenheit.</p><div class="note">Vorgetragen von Ying Feng.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Guqin-instrument.jpg" alt="Guqin" /></div></div></div></details>
+
+    <details><summary><div class="badge">🥁</div><div class="sum-title"><div class="small">Programm 10</div><h4>Kuaiban – Jie Xing Che</h4><div class="type">Rhythmische Erzählkunst</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Kuaiban verbindet gesprochenes Erzählen, Rhythmus und schauspielerische Energie. Begleitet von Bambusklappern entsteht ein schneller, präziser Vortrag mit starker Bühnenwirkung.</p><p>„Jie Xing Che“ gehört zum klassischen Repertoire und erzählt von einer dramatischen Rettungsszene. Im Zentrum stehen Mut, Gerechtigkeit und Klugheit.</p><div class="note">Darsteller: Tienan Fan.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Guzheng.jpg" alt="Kuaiban" /></div></div></div></details>
+
+    <details><summary><div class="badge">✨</div><div class="sum-title"><div class="small">Programm 11</div><h4>Modenschau-Tanz – Goldener Wind und Jadetau</h4><div class="type">Moderne Bühnenkunst</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Diese Performance verbindet Bewegung, Bühnenbild und Kostüm zu einer modernen Form chinesischer Ästhetik. Titel wie „Regen auf Bananenblättern“ oder „Goldener Wind und Jadetau“ zeigen, wie stark chinesische Kunst mit poetischen Naturbildern arbeitet.</p><p>Traditionelle Motive erscheinen hier in moderner, visuell eleganter Gestaltung.</p><div class="note">Mitwirkende: Min Zhou, Xiaoling Guo, Yuan Zhang, Lin Lü, Douaa.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Court%20Ladies%20of%20the%20Tang.jpg" alt="Modenschau-Tanz" /></div></div></div></details>
+
+    <details><summary><div class="badge">🏠</div><div class="sum-title"><div class="small">Programm 12</div><h4>Lieder – Frühling · Familie · Heimat</h4><div class="type">Solo-Liederblock</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Das chinesische Neujahr ist vor allem ein Fest der Familie. Die Lieder in diesem Block handeln von Heimkehr, Verbundenheit und Erinnerung.</p><p><b>„Jun“</b> wirkt wie ein persönlicher Anruf an einen nahestehenden Menschen. <b>„Die Prärie von Hulunbuir“</b> zeichnet mit weiten Landschaftsbildern die Liebe zur Heimat und zur Natur nach. <b>„Drachenbootlied“</b> bringt regionale Volksmusik, Lebendigkeit und dialogische Melodik auf die Bühne.</p><div class="note">Solistinnen und Solisten: Zhiyin Zhou, Ming Yang, Xuehua Piao.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hulunbuir%20Grasslands%2C%20Inner%20Mongolia%20-%209758628436.jpg" alt="Hulunbuir" /></div></div></div></details>
+
+    <details><summary><div class="badge">🌸</div><div class="sum-title"><div class="small">Programm 13</div><h4>Guzheng – Abendlied der Fischerboote & Jasminblüte</h4><div class="type">Traditionelle Instrumentalmusik</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>„Abendlied der Fischerboote“ gehört zu den bekanntesten poetischen Stücken der chinesischen Instrumentalmusik. Es zeichnet eine ruhige Abendszene am Wasser und lebt von fließenden, atmosphärischen Klängen.</p><p>„Jasminblüte“ ist eines der berühmtesten chinesischen Volkslieder überhaupt. Der Liedsinn ist eine schlichte, liebevolle Bewunderung der Jasminblüte – damit steht das Stück für Schönheit, Reinheit und Zartheit.</p><div class="note">Vorgetragen von Yinghan Wang.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Jasmine%20flower.jpg" alt="Jasminblüte" /></div></div></div></details>
+
+    <details><summary><div class="badge">🤝</div><div class="sum-title"><div class="small">Programm 14</div><h4>Abschlusschor – Gemeinschaft & Familie</h4><div class="type">Finale</div></div><div class="toggle">öffnen</div></summary><div class="content"><div class="content-grid"><div><p>Der Abschlusschor steht für Gemeinschaft, Nähe und gegenseitige Fürsorge. Das Leitbild ist die Familie: Menschen sollen einander wie Geschwister begegnen, sich schützen, unterstützen und gemeinsam feiern.</p><p>So schließt der Abend mit einem Gedanken, der kulturelle Grenzen überschreitet: Zusammenhalt ist ein Wert, den jeder verstehen kann.</p><div class="note">Im Programm als Abschlusschor mit allen Mitwirkenden und dem Publikum angekündigt.</div></div><div><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chinese%20New%20Year%20Celebrations%20with%20Lanterns%20in%20Singapore.jpg" alt="Abschlusschor" /></div></div></div></details>
+
+    <footer>© Kulturführer zur Chinesischen Frühlingsfest-Gala Augsburg 2026</footer>
+  </main>
+</body>
+</html>
